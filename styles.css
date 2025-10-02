@@ -1,0 +1,251 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #181818;
+    color: #fff;
+}
+.yt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #212121;
+    padding: 0 24px;
+    height: 56px;
+}
+.yt-header-left, .yt-header-center, .yt-header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.yt-logo {
+    color: #ff0000;
+    font-size: 2em;
+}
+.yt-title {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.yt-header-center input {
+    background: #121212;
+    border: none;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 2px 0 0 2px;
+    width: 300px;
+}
+.yt-header-center button {
+    background: #303030;
+    border: none;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 0 2px 2px 0;
+    cursor: pointer;
+}
+.yt-header-right .yt-avatar {
+    width: 32px;
+    height: 32px;
+    background: #444;
+    border-radius: 50%;
+}
+.yt-main {
+    display: flex;
+}
+.yt-sidebar {
+    width: 220px;
+    background: #212121;
+    min-height: 100vh;
+    padding: 16px 0 0 0;
+    font-size: 1em;
+}
+.yt-sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px 0;
+}
+.yt-sidebar nav ul li {
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+.yt-sidebar nav ul li:hover {
+    background: #383838;
+}
+.yt-sidebar h4 {
+    color: #aaa;
+    margin: 16px 0 8px 24px;
+    font-size: 0.95em;
+    font-weight: normal;
+}
+.yt-content {
+    flex: 1;
+    padding: 0 40px 40px 40px;
+}
+.yt-banner img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+.yt-channel-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 24px;
+}
+.yt-channel-avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid #181818;
+    background: #222;
+}
+.yt-channel-details h1 {
+    margin: 0;
+    font-size: 2em;
+}
+.yt-channel-details a {
+    text-decoration: none;
+    color: #3ea0f0;
+}
+.yt-channel-handle {
+    color: #aaa;
+    margin-right: 12px;
+}
+.yt-channel-meta {
+    color: #aaa;
+    font-size: 0.95em;
+}
+.yt-channel-desc {
+    margin: 8px 0;
+    color: #ccc;
+}
+.yt-more {
+    color: #ababab;
+    cursor: pointer;
+}
+.yt-subscribe-btn {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 18px;
+    font-weight: bold;
+    margin-left: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.yt-tabs ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+    border-bottom: 1px solid #333;
+}
+.yt-tabs ul li {
+    padding: 12px 0;
+    cursor: pointer;
+    color: #aaa;
+    font-weight: 500;
+    position: relative;
+}
+.yt-tabs ul li.active {
+    color: #fff;
+}
+.yt-tabs ul li.active::after {
+    content: "";
+    display: block;
+    height: 3px;
+    background: #fff;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    border-radius: 2px 2px 0 0;
+}
+.yt-featured {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 32px;
+}
+.yt-featured-video {
+    width: 400px;
+}
+.yt-video-thumb {
+    position: relative;
+    width: 100%;
+    height: 225px;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.yt-video-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.yt-video-controls {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    color: #fff;
+    font-size: 1.5em;
+    background: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 8px;
+}
+.yt-video-title {
+    margin-top: 8px;
+    font-weight: bold;
+}
+.yt-featured-info {
+    flex: 1;
+    color: #ccc;
+    font-size: 1em;
+}
+.yt-featured-meta {
+    margin-bottom: 8px;
+}
+.yt-featured-links a {
+    color: #3ea6ff;
+    text-decoration: none;
+    margin-right: 8px;
+    font-size: 0.98em;
+}
+.yt-featured-desc {
+    margin-top: 12px;
+}
+.yt-suggestions {
+    margin-top: 32px;
+}
+.yt-suggestions h2 {
+    font-size: 1.2em;
+    margin-bottom: 16px;
+}
+.yt-suggestion-list {
+    display: flex;
+    gap: 12px;
+}
+.yt-suggestion-card {
+    width: 100%;
+    height: 100%;
+    background: #232323;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.yt-suggestion-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.yt-suggestion-title {
+    padding: 8px;
+    font-size: 1em;
+    color: #fff;
+}
